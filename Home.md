@@ -11,7 +11,13 @@ Stephanie Anderson, Jarret Natha Flotildes, Casey Kim, Samip Poudel, and Austin 
 ### INSTRUCTORS
 Abhay Samant and Evan King
 
-### COMMUNICATION
+### COMMUNICATION AND COLLABORATION
+The team will communicate predominantly using Discord. There is a server created with several channels to facilitate communication and work on the project.
+
+Collaborative coding will predominantly be handled by this GitHub repository
+
+The team will be using Miro to organize our Agile workflow
+Link to the scrumboard: https://miro.com/app/board/uXjVOLmuVd0=/?invite_link_id=137585089757
 
 ### SPRINT VELOCITY
 _{description of how we plan on delegating our work and what time frame we are looking at}_
