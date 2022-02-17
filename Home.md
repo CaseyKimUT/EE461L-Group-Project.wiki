@@ -1,8 +1,19 @@
 Welcome to the EE461L-Group-Project wiki!
 
-# TEAM
-## STUDENT DEVELOPERS
+# PROJECT PLAN
+
+### INTENDED FEATURES
+
+### STUDENT DEVELOPERS
 Stephanie Anderson, Jarret Natha Flotildes, Casey Kim, Samip Poudel, and Austin Taack
 
-## INSTRUCTORS
+### INSTRUCTORS
 Abhay Samant and Evan King
+
+### COMMUNICATION
+
+### SPRINT VELOCITY
+
+### TECH STACK/TOOLS USED
+
+### HIGH LEVEL VISUAL
