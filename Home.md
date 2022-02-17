@@ -24,6 +24,9 @@ _{description of how we plan on delegating our work and what time frame we are l
 
 ### TECH STACK/TOOLS USED
 _{list of what tools and tech we are using}_
+* Python
+* MongoDB
+
 
 ### HIGH LEVEL VISUAL
 _{diagram of how our app will work}_
