@@ -6,7 +6,7 @@ Welcome to the EE461L-Group-Project wiki!
 _{just a brief coverage of what the project is and what features we will be intending to add to it}_
 
 ### STUDENT DEVELOPERS
-Stephanie Anderson, Jarret Natha Flotildes, Casey Kim, Samip Poudel, and Austin Taack
+Stephanie Anderson, Jarret Flotildes, Casey Kim, Samip Poudel, and Austin Taack
 
 ### INSTRUCTORS
 Abhay Samant and Evan King
