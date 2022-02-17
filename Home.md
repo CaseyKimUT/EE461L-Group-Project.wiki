@@ -20,13 +20,16 @@ The team will be using Miro to organize our Agile workflow
 Link to the scrumboard: https://miro.com/app/board/uXjVOLmuVd0=/?invite_link_id=137585089757
 
 ### SPRINT VELOCITY
-_{description of how we plan on delegating our work and what time frame we are looking at}_
+The team will look to work in two week sprints with major checkpoints on February 18th, April 4th, and April 25th. In each sprint, members of the team will complete 1-3 tasks from the board either solo or in small groups. The team will meet every two weeks to prepare for subsequent sprints and discuss any issues/concerns. During the sprints, members will keep each other updated in the Discord on progress, roadblocks, etc.
 
 ### TECH STACK/TOOLS USED
-_{list of what tools and tech we are using}_
+Tentative plan for what tools we intend to use to complete the project:
+
 * Python
 * MongoDB
-
+* React.js
+* Heruko Cloud Deploy
+* Pytest
 
 ### HIGH LEVEL VISUAL
 _{diagram of how our app will work}_
