@@ -2,14 +2,28 @@ Welcome to the EE461L-Group-Project wiki!
 
 # PROJECT PLAN
 
-### INTENDED FEATURES
-_{just a brief coverage of what the project is and what features we will be intending to add to it}_
-
 ### STUDENT DEVELOPERS
 Stephanie Anderson, Jarret Flotildes, Casey Kim, Samip Poudel, and Austin Taack
 
 ### INSTRUCTORS
 Abhay Samant and Evan King
+
+### INTENDED FEATURES
+The app will have three major components:
+- User Interface where users can login and manage projects
+- A Resource Management tool that allows users to check in and check out hardware sets
+- Data Accessing that allows users to view and download online datasets
+
+### System Requirements
+SN0: Accepted quality and reliability metrics 
+SN1: Create and maintain secure user accounts and projects on the system  
+SN2: View the status of all hardware resources in the system 
+SN3: Request available hardware resources and datasets from published sources 
+SN4: Once approved, checkout and manage these resources 
+SN5: Check-in the resources and get status of all hardware resources in the system 
+SN6: Deliver PoC within schedule constraints, with support for scalability 
+SN7: Access to view and download datasets
+![image](https://user-images.githubusercontent.com/99820422/154782856-a156bdaa-45d2-4812-9c59-2aa787fcc5fb.png)
 
 ### COMMUNICATION AND COLLABORATION
 The team will communicate predominantly using Discord. There is a server created with several channels to facilitate communication and work on the project.
@@ -32,4 +46,4 @@ Tentative plan for what tools we intend to use to complete the project:
 * Pytest
 
 ### HIGH LEVEL VISUAL
-_{diagram of how our app will work}_
+![image](https://user-images.githubusercontent.com/99820422/154781842-8539cf07-564e-4843-bb56-5da2717c7b38.png)
