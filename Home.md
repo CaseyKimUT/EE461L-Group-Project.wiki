@@ -23,6 +23,7 @@ SN4: Once approved, checkout and manage these resources
 SN5: Check-in the resources and get status of all hardware resources in the system 
 SN6: Deliver PoC within schedule constraints, with support for scalability 
 SN7: Access to view and download datasets
+
 ![image](https://user-images.githubusercontent.com/99820422/154782856-a156bdaa-45d2-4812-9c59-2aa787fcc5fb.png)
 
 ### COMMUNICATION AND COLLABORATION
