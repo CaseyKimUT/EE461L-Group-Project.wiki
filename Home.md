@@ -14,7 +14,7 @@ The app will have three major components:
 - A Resource Management tool that allows users to check in and check out hardware sets
 - Data Accessing that allows users to view and download online datasets
 
-### System Requirements
+### SYSTEM REQUIREMENTS
 SN0: Accepted quality and reliability metrics 
 SN1: Create and maintain secure user accounts and projects on the system  
 SN2: View the status of all hardware resources in the system 
