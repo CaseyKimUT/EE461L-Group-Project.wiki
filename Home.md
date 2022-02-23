@@ -54,4 +54,4 @@ Tentative plan for what tools we intend to use to complete the project:
 * Pytest
 
 ### HIGH LEVEL VISUAL
-![image](https://user-images.githubusercontent.com/99820422/155422325-faba96b8-157a-42a3-8ff5-1ed1e3dc4076.png)
+![image](https://user-images.githubusercontent.com/99820422/155422468-467f25d4-a985-4003-b332-155ab216caca.png)
