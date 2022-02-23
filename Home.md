@@ -31,7 +31,7 @@ SN6: Deliver PoC within schedule constraints, with support for scalability
 
 SN7: Access to view and download datasets
 
-![image](https://user-images.githubusercontent.com/99820422/154782856-a156bdaa-45d2-4812-9c59-2aa787fcc5fb.png)
+![image](https://user-images.githubusercontent.com/99820422/155422363-64ec437a-e7ff-433c-9810-2e4d62941645.png)
 
 ### COMMUNICATION AND COLLABORATION
 The team will communicate predominantly using Discord. There is a server created with several channels to facilitate communication and work on the project.
