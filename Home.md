@@ -29,9 +29,7 @@ SN5: Check-in the resources and get status of all hardware resources in the syst
 
 SN6: Deliver PoC within schedule constraints, with support for scalability 
 
-SN7: Access to view and download datasets
-
-![image](https://user-images.githubusercontent.com/99820422/155422363-64ec437a-e7ff-433c-9810-2e4d62941645.png)
+![image](https://user-images.githubusercontent.com/99820422/155423744-81679630-80d8-40a7-90e4-953592397f38.png)
 
 ### COMMUNICATION AND COLLABORATION
 The team will communicate predominantly using Discord. There is a server created with several channels to facilitate communication and work on the project.
